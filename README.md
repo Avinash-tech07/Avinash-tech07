@@ -101,8 +101,8 @@ A collaborative full-stack software project developed during my remote internshi
 
 ## 💼 Experience
 
-**Full Stack Developer Intern (Remote)** — **QOE Technologies and Services**  
-*May 2026 – June 2026*
+**Full Stack Developer Intern (Remote)** — **DTechAcademy**  
+*May 2026 – July 2026*
 
 - Collaborated with a remote team on the **Sellora AI** group project.
 - Contributed to application development, debugging, and issue resolution.
