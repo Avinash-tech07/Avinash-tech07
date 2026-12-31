@@ -8,7 +8,7 @@
 
 I build practical, user-focused applications — from Java and MySQL systems to modern web apps and AWS serverless prototypes.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avinash-tech07.github.io/Portfolio-Website/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avinash-tech07.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avinashkumarsharmaa/)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avinashsharma.cc@gmail.com)
 
